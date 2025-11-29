@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gestión de Mascotas</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../css/mascotas.css">
+</head>
+<body>
+    <header class="main-header">
+        <h1>Gestión de Mascotas</h1>
+        <p>Administra la información de las mascotas registradas.</p>
+    </header>
+
+    <main class="main-content">
+        <div class="back-button-container">
+            <a href="../index.html" class="btn btn-back">← Volver al Menú Principal</a>
+        </div>
+
+        <div class="content-wrapper">
+            <section class="form-section card">
+                <h2 class="section-title">Formulario de Mascota</h2>
+                <form id="petForm">
+                    <div class="form-group">
+                        <label for="idMascota">Identificación de Mascota: *</label>
+                        <input type="text" id="idMascota" required placeholder="Ej: PET001 o CHIP-ABC123">
+                        <small class="error-message" id="errorIdMascota"></small>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="nombreMascota">Nombre de Mascota: *</label>
+                        <input type="text" id="nombreMascota" required placeholder="Ej: Firulais">
+                        <small class="error-message" id="errorNombreMascota"></small>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="tipoMascota">Tipo de Mascota: *</label>
+                        <select id="tipoMascota" required>
+                            <option value="">Seleccione el tipo</option>
+                            <option value="Perro">Perro</option>
+                            <option value="Gato">Gato</option>
+                            <option value="Ave">Ave</option>
+                            <option value="Reptil">Reptil</option>
+                            <option value="Otro">Otro</option>
+                        </select>
+                        <small class="error-message" id="errorTipoMascota"></small>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="fechaNacimiento">Fecha de Nacimiento: *</label>
+                        <input type="date" id="fechaNacimiento" required>
+                        <small class="error-message" id="errorFechaNacimiento"></small>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="duenoAsignado">Dueño Asignado: *</label>
+                        <select id="duenoAsignado" required>
+                            <option value="">Seleccione un dueño</option>
+                        </select>
+                        <small class="error-message" id="errorDuenoAsignado"></small>
+                    </div>
+
+                    <div class="form-actions">
+                        <button type="submit" class="btn btn-primary">Guardar Mascota</button>
+                        <button type="button" class="btn btn-secondary" id="cancelEditPet">Cancelar Edición</button>
+                    </div>
+                    <p class="global-message" id="formMessagePet"></p>
+                </form>
+            </section>
+
+            <section class="table-section card">
+                <h2 class="section-title">Listado de Mascotas</h2>
+                <div class="table-responsive">
+                    <table id="petsTable">
+                        <thead>
+                            <tr>
+                                <th>ID Mascota</th>
+                                <th>Nombre</th>
+                                <th>Tipo</th>
+                                <th>Fecha Nacimiento</th>
+                                <th>Dueño</th>
+                                <th>Acciones</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                        </tbody>
+                    </table>
+                </div>
+                <p class="no-data-message" id="noPetsMessage">No hay mascotas registradas aún.</p>
+            </section>
+        </div>
+    </main>
+
+    <footer class="main-footer">
+        <p>&copy; 2025 Sistema de Gestión de Mascotas. Todos los derechos reservados.</p>
+    </footer>
+
+    <script src="../js/mascotas.js"></script>
+</body>
+</html>

@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gestión de Dueños</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../css/dueños.css">
+</head>
+<body>
+    <header class="main-header">
+        <h1>Gestión de Dueños</h1>
+        <p>Administra la información de los dueños de mascotas.</p>
+    </header>
+
+    <main class="main-content">
+        <div class="back-button-container">
+            <a href="../index.html" class="btn btn-back">← Volver al Menú Principal</a>
+        </div>
+
+        <div class="content-wrapper">
+            <section class="form-section card">
+                <h2 class="section-title">Formulario de Dueño</h2>
+                <form id="ownerForm">
+                    <div class="form-group">
+                        <label for="idDueno">Identificación del Dueño: *</label>
+                        <input type="text" id="idDueno" required placeholder="Ej: CC1234567890 o DNI-ABC123">
+                        <small class="error-message" id="errorIdDueno"></small>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="nombreDueno">Nombre Completo: *</label>
+                        <input type="text" id="nombreDueno" required placeholder="Ej: Juan Pérez García">
+                        <small class="error-message" id="errorNombreDueno"></small>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="correoDueno">Correo Electrónico: *</label>
+                        <input type="email" id="correoDueno" required placeholder="Ej: ejemplo@correo.com">
+                        <small class="error-message" id="errorCorreoDueno"></small>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="telefonoDueno">Teléfono:</label>
+                        <input type="tel" id="telefonoDueno" placeholder="Ej: 3001234567 (8-15 dígitos)">
+                        <small class="error-message" id="errorTelefonoDueno"></small>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="direccionDueno">Dirección:</label>
+                        <input type="text" id="direccionDueno" placeholder="Ej: Calle 123 #45-67">
+                        <small class="error-message" id="errorDireccionDueno"></small>
+                    </div>
+
+                    <div class="form-actions">
+                        <button type="submit" class="btn btn-primary">Guardar Dueño</button>
+                        <button type="button" class="btn btn-secondary" id="cancelEditOwner">Cancelar Edición</button>
+                    </div>
+                    <p class="global-message" id="formMessageOwner"></p>
+                </form>
+            </section>
+
+            <section class="table-section card">
+                <h2 class="section-title">Listado de Dueños</h2>
+                <div class="table-responsive">
+                    <table id="ownersTable">
+                        <thead>
+                            <tr>
+                                <th>Identificación</th>
+                                <th>Nombre Completo</th>
+                                <th>Correo</th>
+                                <th>Teléfono</th>
+                                <th>Dirección</th>
+                                <th>Acciones</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                        </tbody>
+                    </table>
+                </div>
+                <p class="no-data-message" id="noOwnersMessage">No hay dueños registrados aún.</p>
+            </section>
+        </div>
+    </main>
+
+    <footer class="main-footer">
+        <p>&copy; 2025 Sistema de Gestión de Mascotas. Todos los derechos reservados.</p>
+    </footer>
+
+    <script src="../js/dueños.js"></script>
+</body>
+</html>

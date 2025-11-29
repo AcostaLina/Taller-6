@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Listado Mascotas-Dueños</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../css/listado.css">
+</head>
+<body>
+    <header class="main-header">
+        <h1>Listado Mascotas-Dueños</h1>
+        <p>Visualiza la relación completa entre mascotas y sus dueños.</p>
+    </header>
+
+    <main class="main-content">
+        <div class="back-button-container">
+            <a href="../index.html" class="btn btn-back">← Volver al Menú Principal</a>
+        </div>
+
+        <div class="content-wrapper">
+            <section class="table-section card">
+                <h2 class="section-title">Listado Completo</h2>
+                <div class="table-responsive">
+                    <table id="listingTable">
+                        <thead>
+                            <tr>
+                                <th>Nombre del Dueño</th>
+                                <th>Nombre de la Mascota</th>
+                                <th>Tipo de Mascota</th>
+                                <th>Fecha de Nacimiento</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                        </tbody>
+                    </table>
+                </div>
+                <p class="no-data-message" id="noListingMessage">No hay registros para mostrar.</p>
+            </section>
+        </div>
+    </main>
+
+    <footer class="main-footer">
+        <p>&copy; 2025 Sistema de Gestión de Mascotas. Todos los derechos reservados.</p>
+    </footer>
+
+    <script src="../js/listado.js"></script>
+</body>
+</html>
